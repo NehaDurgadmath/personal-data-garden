@@ -1,0 +1,6 @@
+mkdir utils pages
+type nul > app.py
+type nul > .env
+type nul > .gitignore
+type nul > utils/sentiment.py
+type nul > utils/data_manager.py
